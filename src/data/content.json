@@ -1,0 +1,671 @@
+{
+  "profile": {
+    "name": "Aditi Raj",
+    "positioning": "AI Engineer | Machine Learning | Generative AI | Applied Research",
+    "identity": "Intelligence in Motion",
+    "headline": "Building intelligent systems. Exploring meaningful possibilities.",
+    "statement": "An exploration of artificial intelligence, machine learning, and technology-driven solutions to real-world problems.",
+    "email": "aditibharadwaj2727@gmail.com",
+    "github": "https://github.com/shasashe",
+    "linkedin": "https://linkedin.com/in/aditi-raj-2727",
+    "education": {
+      "degree": "B.E. Computer Science and Engineering",
+      "school": "Chandigarh University",
+      "place": "Punjab, India",
+      "period": "2021 – 2025",
+      "cgpa": "7.99 CGPA"
+    },
+    "about": [
+      "My recent work sits where AI meets sustainability: in Tokyo, with Estoma Co. Ltd., I built a retrieval-augmented system that helps answer ESG questionnaires across environmental, social and governance topics.",
+      "I studied Computer Science and Engineering at Chandigarh University (2021 – 2025). Since then I have also assessed technology and startups at iDEX under India's Ministry of Defence, and built a blockchain content platform at Timechain Labs.",
+      "What holds these together is an interest in AI that is grounded in evidence and useful to a person with a decision to make. Sustainability is where I want to take that further."
+    ],
+    "focus": "AI for Sustainability & ESG"
+  },
+  "projects": [
+    {
+      "slug": "esg-automation",
+      "accent": "#970747",
+      "tint": "#fcf0f5",
+      "title": "ESG Questionnaire Automation",
+      "category": "Professional AI engineering",
+      "org": "Estoma Co. Ltd., Tokyo · METI Government of Japan Global Internship Program",
+      "period": "October – December 2025",
+      "status": "Completed internship work",
+      "summary": "A retrieval-augmented system that drafts answers to ESG questionnaires from company documents and earlier responses.",
+      "metrics": [
+        [
+          "250+",
+          "real-world ESG queries evaluated"
+        ],
+        [
+          "≈92%",
+          "average semantic correctness"
+        ]
+      ],
+      "overview": "An AI-powered ESG questionnaire automation system supporting supply-chain and sustainability compliance, spanning environmental impact, governance compliance and social responsibility disclosures.",
+      "problem": "ESG questionnaires ask detailed questions whose answers are spread across policy documents and previous submissions. Each answer has to be found, related to its context and stated consistently.",
+      "objective": "Retrieve the right evidence for each question and generate a contextual response grounded in it.",
+      "contribution": [
+        "Designed and implemented the AI-powered ESG questionnaire automation system.",
+        "Built a Retrieval-Augmented Generation pipeline using Pinecone for vector storage and semantic retrieval of ESG documents.",
+        "Implemented Graph-based RAG through relational structuring of documents and historical questionnaire answers.",
+        "Evaluated and refined the system against 250+ real-world ESG queries."
+      ],
+      "approach": "Vector search finds passages that resemble a question. Relational structure adds what similarity alone can miss: which documents and past answers belong together. Both feed the context used to generate the response.",
+      "flowTitle": "From ESG documents to evaluated answers",
+      "flow": [
+        [
+          "ESG documents",
+          "Source material across environmental, social and governance topics, plus historical questionnaire answers."
+        ],
+        [
+          "Document processing",
+          "Documents are prepared into units that can be indexed and retrieved."
+        ],
+        [
+          "Vector representation and storage",
+          "Representations are stored in Pinecone."
+        ],
+        [
+          "Semantic retrieval",
+          "A question retrieves passages by meaning rather than exact wording."
+        ],
+        [
+          "Graph-based relationships",
+          "Documents and earlier answers are structured relationally (GraphRAG)."
+        ],
+        [
+          "Contextual response generation",
+          "Retrieved and related context grounds the drafted answer."
+        ],
+        [
+          "Evaluation",
+          "250+ real-world ESG queries, with nearly 92% average semantic correctness."
+        ]
+      ],
+      "stack": [
+        "RAG",
+        "GraphRAG",
+        "Pinecone",
+        "Semantic retrieval",
+        "LangGraph"
+      ],
+      "results": [
+        "Nearly 92% average semantic correctness across 250+ real-world ESG queries.",
+        "Coverage of environmental impact, governance compliance and social responsibility domains."
+      ],
+      "takeaway": "Grounding quality depends on how knowledge is organised, not only on how it is embedded. Relationships between documents and past answers are context worth retrieving.",
+      "limitations": "Semantic correctness is an average and is not a substitute for human review of a compliance disclosure. Diagrams here are conceptual: company documents, code and internal architecture are confidential and not reproduced."
+    },
+    {
+      "slug": "fake-review-detection",
+      "accent": "#970747",
+      "tint": "#fcf0f5",
+      "title": "Scalable Fake Review Detection",
+      "category": "Academic research · NLP",
+      "org": "Presented at AIMLA 2025, International Conference on Artificial Intelligence & Machine Learning Applications",
+      "period": "2025",
+      "status": "Co-authored research, presented",
+      "summary": "Comparing classical, recurrent and transformer models for detecting deceptive e-commerce reviews.",
+      "metrics": [
+        [
+          "94.2%",
+          "BERT accuracy, benchmark evaluation"
+        ],
+        [
+          "93.1%",
+          "BERT F1-score, benchmark evaluation"
+        ]
+      ],
+      "overview": "Co-authored research on an NLP and machine learning framework for detecting deceptive e-commerce reviews.",
+      "problem": "Deceptive reviews distort purchasing decisions and weaken trust in online information. Their wording can look ordinary, so detection benefits from signals in both the text and the reviewer's behaviour.",
+      "objective": "Investigate which representations and model families best separate deceptive reviews from genuine ones.",
+      "contribution": [
+        "Co-authored the research.",
+        "Investigated text preprocessing and sentiment analysis.",
+        "Studied linguistic and reviewer-behaviour features.",
+        "Comparative evaluation of Logistic Regression, SVM, Random Forest, LSTM and BERT."
+      ],
+      "approach": "Review text is preprocessed and described through sentiment, linguistic and reviewer-behaviour signals, then five model families are compared, from linear baselines to a transformer.",
+      "flowTitle": "Research methodology",
+      "flow": [
+        [
+          "Review data",
+          "E-commerce review text and associated reviewer behaviour."
+        ],
+        [
+          "Text preprocessing",
+          "Text is cleaned and normalised for modelling."
+        ],
+        [
+          "Sentiment and features",
+          "Sentiment analysis with linguistic and reviewer-behaviour features."
+        ],
+        [
+          "Model families",
+          "Logistic Regression, SVM, Random Forest, LSTM and BERT."
+        ],
+        [
+          "Comparative evaluation",
+          "BERT achieved 94.2% accuracy and a 93.1% F1-score."
+        ]
+      ],
+      "stack": [
+        "NLP",
+        "Sentiment analysis",
+        "Logistic Regression",
+        "SVM",
+        "Random Forest",
+        "LSTM",
+        "BERT"
+      ],
+      "results": [
+        "BERT: 94.2% accuracy and 93.1% F1-score on the benchmark evaluation.",
+        "Publication listed as IEEE Xplore."
+      ],
+      "takeaway": "Trustworthy information systems need comparison, not assumption: baselines show what a contextual model actually adds.",
+      "limitations": "Benchmark performance does not guarantee the same behaviour on other platforms, languages or newer forms of generated text."
+    },
+    {
+      "slug": "udyamai",
+      "accent": "#970747",
+      "tint": "#fcf0f5",
+      "title": "UdyamAI",
+      "tagline": "Every Entrepreneur Deserves a Co-Founder.",
+      "category": "Human-centred AI · Ongoing",
+      "org": "Independent project",
+      "period": "2026 – Present",
+      "status": "In development · prototype",
+      "summary": "A conversational business-intelligence project: code does the arithmetic, a language model explains it, and the founder decides.",
+      "metrics": [
+        [
+          "₹350",
+          "contribution per order, tested tailoring example"
+        ],
+        [
+          "2",
+          "orders to break even in that example"
+        ]
+      ],
+      "overview": "A human-centred AI-powered business intelligence project exploring how AI can help entrepreneurs analyse business finances and explore relevant government support information.",
+      "problem": "A founder who knows their craft still has to price, budget, plan and find support, often alone. Help exists, but it is scattered, and the founder has to carry their own situation from one source to the next.",
+      "objective": "One conversation that keeps founder context and leads to a practical next step that the founder can check and choose.",
+      "contribution": [
+        "Developing the human-centred business intelligence platform.",
+        "Designed a financial analysis workflow using deterministic calculations for revenue, operating costs, profit margins and break-even estimates.",
+        "Exploring a RAG pipeline using BGE-M3 embeddings and ChromaDB over government-support resources.",
+        "Designed an application architecture integrating FastAPI with Gemma 3 4B through Ollama."
+      ],
+      "approach": "Each kind of answer has its own engine. Financial figures come from backend calculators, government information comes from retrieval, and Gemma 3 4B interprets and explains. This is a conceptual prototype architecture; not every link has been verified end to end.",
+      "flowTitle": "Prototype architecture (conceptual)",
+      "flow": [
+        [
+          "Founder interface",
+          "A question in ordinary words, for example: is this order worth taking?"
+        ],
+        [
+          "Founder context",
+          "The business, its stage, costs and budget."
+        ],
+        [
+          "Deterministic calculators",
+          "Backend code produces revenue, costs, margin and break-even figures."
+        ],
+        [
+          "Retrieval (RAG)",
+          "BGE-M3 embeddings and ChromaDB retrieve government-support information."
+        ],
+        [
+          "Gemma 3 4B · Ollama",
+          "The model interprets the figures and retrieved material and explains them."
+        ],
+        [
+          "Founder decides",
+          "Recommendations are checked against official sources; the choice stays with the person."
+        ]
+      ],
+      "stack": [
+        "Python",
+        "FastAPI",
+        "RAG",
+        "BGE-M3",
+        "ChromaDB",
+        "Gemma 3 4B",
+        "Ollama"
+      ],
+      "results": [
+        "Demonstrated: the deterministic financial calculation on an illustrative tailoring scenario."
+      ],
+      "status_table": [
+        [
+          "Demonstrated",
+          "Financial calculation for a tested tailoring example: revenue, costs, operating profit, margin, break-even."
+        ],
+        [
+          "Under development or testing",
+          "Government-scheme retrieval, basic GST and registration guidance, idea exploration, business planning, market intelligence, sign-in and founder onboarding."
+        ],
+        [
+          "Proposed direction",
+          "Founder context and memory linking these areas, so that a pricing answer can inform planning."
+        ]
+      ],
+      "takeaway": "Not every answer should be generated. Numbers belong to code, and the model is most useful explaining them.",
+      "limitations": "Not a production system. Scheme recommendations are not yet fully verified, and no eligibility or approval is promised. The intended benefits have not been measured with users."
+    },
+    {
+      "slug": "predictive-maintenance",
+      "accent": "#970747",
+      "tint": "#fcf0f5",
+      "title": "Car Predictive Maintenance",
+      "category": "Applied ML · Full-stack",
+      "org": "Project",
+      "period": "January – April 2025",
+      "status": "Completed project",
+      "summary": "LightGBM models on vehicle sensor data, served through a Flask API to a React interface with maintenance notifications.",
+      "metrics": [
+        [
+          "2",
+          "LightGBM models: regressor and classifier"
+        ],
+        [
+          "3",
+          "layers integrated: models, Flask API, React"
+        ]
+      ],
+      "overview": "An AI-driven predictive maintenance system combining anomaly detection and supervised models in a full-stack application.",
+      "problem": "Fixed-schedule or after-failure servicing can miss early signs of component trouble or replace parts sooner than needed.",
+      "objective": "Identify patterns associated with potential component failures early enough to plan maintenance.",
+      "contribution": [
+        "Applied a predictive maintenance methodology using vehicle sensor data, anomaly detection and data-driven analysis.",
+        "Developed LightGBM Regressor and Classifier models with feature engineering and model evaluation.",
+        "Integrated the models into a React and Flask API application with real-time notifications."
+      ],
+      "approach": "Sensor readings are engineered into features; anomaly detection and LightGBM models estimate emerging risk, and the application turns that into a prompt to schedule maintenance.",
+      "flowTitle": "From sensor signal to maintenance prompt",
+      "flow": [
+        [
+          "Vehicle sensor data",
+          "Readings that describe the condition of components."
+        ],
+        [
+          "Feature engineering",
+          "Signals are shaped into inputs a model can learn from."
+        ],
+        [
+          "Anomaly detection",
+          "Unusual patterns are surfaced."
+        ],
+        [
+          "LightGBM models",
+          "Regression for predictive analysis, classification for failure detection."
+        ],
+        [
+          "Flask API",
+          "Model outputs are served to the application."
+        ],
+        [
+          "React interface",
+          "Real-time notifications support proactive scheduling."
+        ]
+      ],
+      "stack": [
+        "Python",
+        "Flask",
+        "React",
+        "TypeScript",
+        "LightGBM"
+      ],
+      "results": [
+        "A working integration of predictive models with a web interface and real-time maintenance notifications."
+      ],
+      "takeaway": "A prediction becomes useful when it reaches someone in time to act on it.",
+      "limitations": "Quantitative model metrics are not reported here. Useful next steps: validation on fleet data and monitoring for sensor drift."
+    },
+    {
+      "slug": "labour-force-analysis",
+      "accent": "#970747",
+      "tint": "#fcf0f5",
+      "title": "Canadian Labour Force Analysis",
+      "category": "Data science · Apexathon 2025",
+      "org": "Apexathon 2025, AI and Data Science Hackathon",
+      "period": "2025",
+      "status": "Completed hackathon project",
+      "summary": "Exploratory analysis, data-quality auditing and a three-model regression comparison on labour survey data.",
+      "metrics": [
+        [
+          "Top 8",
+          "finalist among 300+ teams"
+        ],
+        [
+          "3",
+          "regression models compared"
+        ]
+      ],
+      "overview": "Analysis of the Canadian Labour Force dataset across employment, demographic, working-hours and earnings variables.",
+      "problem": "Survey data contains missing values, inconsistencies and skew that must be understood before any model result can be trusted.",
+      "objective": "Describe the data honestly, then compare regression models for predicting the FINALWT variable.",
+      "contribution": [
+        "Conducted exploratory data analysis with descriptive statistics, histograms and box plots.",
+        "Performed missing-value and data-quality analysis and examined the distribution of FINALWT.",
+        "Compared LightGBM, XGBoost and Decision Tree regressors using RMSE and MAE."
+      ],
+      "approach": "Quality checks come first, then distributions and outliers, then a like-for-like comparison on two error measures.",
+      "flowTitle": "Analysis workflow",
+      "flow": [
+        [
+          "Survey dataset",
+          "Employment, demographic, working-hours and earnings variables."
+        ],
+        [
+          "Data quality audit",
+          "Missing values and inconsistencies in survey variables."
+        ],
+        [
+          "Exploration",
+          "Means, medians, histograms and box plots to find potential outliers."
+        ],
+        [
+          "Modelling",
+          "LightGBM, XGBoost and Decision Tree regressors."
+        ],
+        [
+          "Evaluation",
+          "RMSE and MAE; LightGBM achieved the lowest errors."
+        ]
+      ],
+      "stack": [
+        "Python",
+        "Pandas",
+        "NumPy",
+        "EDA",
+        "LightGBM",
+        "XGBoost",
+        "Decision Trees"
+      ],
+      "results": [
+        "LightGBM achieved the lowest RMSE and MAE in the reported evaluation.",
+        "Top 8 finalist, Apexathon 2025 (300+ teams)."
+      ],
+      "takeaway": "Data-quality findings are results too, and they set the limits on what a model comparison can claim.",
+      "limitations": "FINALWT is a survey sampling weight, so predicting it is a modelling exercise rather than a labour-market forecast."
+    }
+  ],
+  "experience": [
+    {
+      "org": "METI Government of Japan · Estoma Co. Ltd.",
+      "role": "Global Intern — Sustainability, ESG & AI Automation",
+      "place": "Tokyo, Japan",
+      "period": "Oct – Dec 2025",
+      "points": [
+        "AI-powered ESG questionnaire automation using RAG, Pinecone and graph-based retrieval.",
+        "Evaluated on 250+ real-world queries with nearly 92% average semantic correctness."
+      ],
+      "tags": [
+        "RAG",
+        "GraphRAG",
+        "Pinecone",
+        "ESG"
+      ]
+    },
+    {
+      "org": "iDEX · Defence Innovation Organisation, Ministry of Defence",
+      "role": "Project Management Intern",
+      "place": "New Delhi, India",
+      "period": "Sept 2025 – Mar 2026",
+      "points": [
+        "Startup evaluation and dual-use defence innovation under the Navy/DPSUs vertical.",
+        "Researched and co-presented technical studies on Machine Health Monitoring.",
+        "Technical reports on India–Germany collaboration and INDUS-X; data analysis in Excel and Power BI.",
+        "Technology assessment using TRL, domains, venture stage and dual-use potential."
+      ],
+      "tags": [
+        "Technology assessment",
+        "Power BI",
+        "Excel",
+        "Research"
+      ]
+    },
+    {
+      "org": "Timechain Labs",
+      "role": "Blockchain Developer Intern & Open Source Contributor",
+      "place": "Remote",
+      "period": "June – Dec 2024",
+      "points": [
+        "Blockchain-integrated content publishing platform in SvelteKit and NestJS with Paymail micropayments.",
+        "Backend services, authentication, feeds and Swagger-documented APIs.",
+        "Open-source contributions, tutorials and latency and throughput analysis."
+      ],
+      "tags": [
+        "SvelteKit",
+        "NestJS",
+        "APIs",
+        "Open source"
+      ]
+    },
+    {
+      "org": "Chandigarh University",
+      "role": "Machine Learning Training — NLP",
+      "place": "Onsite",
+      "period": "June – Aug 2023",
+      "points": [
+        "Sentiment analysis and fake news detection models.",
+        "Feature engineering, model training and evaluation."
+      ],
+      "tags": [
+        "NLTK",
+        "Scikit-learn",
+        "TensorFlow"
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "title": "Scalable Fake Review Detection",
+      "status": "Presented",
+      "venue": "AIMLA 2025 — International Conference on Artificial Intelligence & Machine Learning Applications",
+      "outlet": "IEEE Xplore",
+      "area": "NLP · Trustworthy information",
+      "text": "Co-authored NLP and machine learning framework for detecting deceptive e-commerce reviews, comparing Logistic Regression, SVM, Random Forest, LSTM and BERT. BERT reached 94.2% accuracy and 93.1% F1-score on the benchmark evaluation."
+    },
+    {
+      "title": "Virtual Assistant Using Python",
+      "status": "Accepted",
+      "venue": "ICABEC 2023",
+      "outlet": "Taylor & Francis / CRC Press (Scopus Indexed)",
+      "area": "Speech interaction",
+      "text": "A Python voice-activated assistant integrating speech interaction and automated information retrieval, with information search and scheduling."
+    },
+    {
+      "title": "Smart Home Automation Using IoT",
+      "status": "Accepted",
+      "venue": "ICRMAM-24, International Conference, Buenos Aires, Argentina",
+      "outlet": "",
+      "area": "Internet of Things",
+      "text": "A hardware-based IoT prototype for monitoring and controlling home functions, with a complementary review paper on architectures, sensor integration and cloud connectivity."
+    }
+  ],
+  "skills": [
+    [
+      "Programming Languages",
+      [
+        "Python",
+        "C/C++",
+        "Java",
+        "JavaScript",
+        "TypeScript",
+        "SQL"
+      ]
+    ],
+    [
+      "Data Science & Analytics",
+      [
+        "Pandas",
+        "NumPy",
+        "Matplotlib",
+        "Data Cleaning",
+        "EDA",
+        "Data Visualisation",
+        "Statistical Analysis",
+        "Advanced Excel",
+        "Power BI (DAX, Dashboards, Data Modelling)"
+      ]
+    ],
+    [
+      "Machine Learning & Deep Learning",
+      [
+        "Scikit-learn",
+        "TensorFlow",
+        "LightGBM",
+        "Supervised Learning",
+        "Classification",
+        "Regression",
+        "Feature Engineering",
+        "Model Training",
+        "Model Evaluation"
+      ]
+    ],
+    [
+      "NLP & Generative AI",
+      [
+        "NLTK",
+        "LangChain",
+        "LangChain Agents",
+        "RAG",
+        "GraphRAG",
+        "GPT-2",
+        "Gemma 3",
+        "BGE-M3"
+      ]
+    ],
+    [
+      "Databases & Vector Search",
+      [
+        "MySQL",
+        "PostgreSQL",
+        "Prisma",
+        "Pinecone",
+        "ChromaDB"
+      ]
+    ],
+    [
+      "Computer Vision",
+      [
+        "Image Processing",
+        "Computer Vision Fundamentals"
+      ]
+    ],
+    [
+      "Cloud & Development Tools",
+      [
+        "AWS",
+        "Docker",
+        "Git",
+        "Linux",
+        "Jupyter Notebook",
+        "FastAPI",
+        "Flask",
+        "React",
+        "Ollama",
+        "Swagger",
+        "Postman",
+        "Vercel",
+        "GitHub Pages"
+      ]
+    ]
+  ],
+  "achievements": [
+    [
+      "2025",
+      "Grace Hopper Celebration India (GHCI 25) Scholar",
+      "AnitaB.org India"
+    ],
+    [
+      "2025",
+      "Internships in Japan for AI and Tech Talent — completion",
+      "METI Government of Japan"
+    ],
+    [
+      "2025",
+      "Top 8 Finalist, Apexathon 2025",
+      "AI and Data Science Hackathon, 300+ teams"
+    ],
+    [
+      "2025",
+      "Top 10 Regional Round Winner, SAP HackFest 2025",
+      "Sustainable Business theme, team Data Rangers"
+    ],
+    [
+      "2025",
+      "Participant, GHCI 25 Hackathon",
+      "Unbound with GenAI"
+    ],
+    [
+      "2024",
+      "Third Position, Ideathon",
+      "Coding Ninjas"
+    ],
+    [
+      "2023",
+      "Top 1% Scorer, Internet of Things examination",
+      "NPTEL"
+    ],
+    [
+      "2018",
+      "State Awardee",
+      "National Children's Science Congress"
+    ]
+  ],
+  "certificates": [
+    [
+      "2026",
+      "AI Safety Atlas Fundamentals Sequence",
+      "AI Safety Collab (European Network for AI Safety)"
+    ],
+    [
+      "2023",
+      "Tweet Emotion Recognition using TensorFlow",
+      "Coursera Project Network"
+    ],
+    [
+      "2023",
+      "AutoML Tools for Data Science",
+      "Coursera Project Network"
+    ]
+  ],
+  "interests": [
+    [
+      "AI for sustainability and ESG",
+      "Helping organisations answer sustainability questions with traceable evidence."
+    ],
+    [
+      "Generative AI",
+      "What generative models can reliably do, and where they should not be trusted alone."
+    ],
+    [
+      "Knowledge-grounded language models",
+      "Retrieval and structure as ways to tie answers to evidence."
+    ],
+    [
+      "Intelligent agents",
+      "Systems that plan across steps while staying inspectable."
+    ],
+    [
+      "Applied machine learning",
+      "Models that reach an actual workflow."
+    ],
+    [
+      "Responsible AI",
+      "Honest evaluation, stated limits and safety."
+    ],
+    [
+      "Human-centred technology",
+      "Designing around the person who has to act."
+    ],
+    [
+      "AI-assisted decision-making",
+      "Support that informs a choice without taking it."
+    ]
+  ]
+}
